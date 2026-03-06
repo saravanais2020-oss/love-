@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+<title>For Someone Special ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+color:white;
+text-align:center;
+overflow:hidden;
+background:#8b0000;
+}
+
+section{
+height:100vh;
+display:none;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:30px;
+position:relative;
+background:radial-gradient(circle,#ff4d6d,#8b0000);
+}
+
+#welcome{
+display:flex;
+}
+
+.hearts span{
+position:absolute;
+font-size:22px;
+animation:zigzag 7s linear infinite;
+opacity:0.8;
+}
+
+@keyframes zigzag{
+
+0%{transform:translate(0,-10vh);opacity:0;}
+
+25%{transform:translate(50px,30vh);}
+
+50%{transform:translate(-50px,60vh);}
+
+75%{transform:translate(50px,90vh);}
+
+100%{transform:translate(0,120vh);opacity:1;}
+
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:64px;
+margin-bottom:15px;
+}
+
+p{
+max-width:750px;
+font-size:22px;
+line-height:1.9;
+}
+
+.rose{
+font-size:85px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.rose:hover{
+transform:scale(1.2);
+}
+
+.photo{
+width:280px;
+border-radius:20px;
+cursor:pointer;
+box-shadow:0 0 25px pink;
+transition:0.4s;
+}
+
+video{
+width:60%;
+max-height:60vh;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 0 30px #ff4d6d;
+}
+
+button{
+padding:14px 28px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff2e63;
+cursor:pointer;
+margin-top:20px;
+font-weight:bold;
+}
+
+.click{
+margin-top:12px;
+font-size:18px;
+opacity:0.9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="music" loop>
+<source src="../image/song" type="audio/mpeg">
+</audio>
+
+<div class="hearts">
+<span style="left:5%">❤️</span>
+<span style="left:15%">❤️</span>
+<span style="left:25%">❤️</span>
+<span style="left:35%">❤️</span>
+<span style="left:45%">❤️</span>
+<span style="left:55%">❤️</span>
+<span style="left:65%">❤️</span>
+<span style="left:75%">❤️</span>
+<span style="left:85%">❤️</span>
+<span style="left:95%">❤️</span>
+</div>
+
+<!-- SECTION 1 -->
+
+<section id="welcome">
+
+<h1>Something Special For You ❤️</h1>
+
+<p>I MADE THIS JUST FOR YOU.</p>
+
+<div class="rose" onclick="next('photo')">🌹</div>
+
+<p class="click">TOUCH THE ROSE 🌹</p>
+
+</section>
+
+<!-- SECTION 2 -->
+
+<section id="photo">
+
+<h1>Just One Moment ❤️</h1>
+
+<img src="../image/we.jpg" class="photo"
+onclick="next('video')">
+
+<p class="click">TOUCH THE PHOTO ❤️</p>
+
+</section>
+
+<!-- SECTION 3 -->
+
+<section id="video">
+
+<h1>Watch This ❤️</h1>
+
+<video autoplay muted loop controls>
+<source src="../image/video.mp4" type="video/mp4">
+</video>
+
+<button onclick="next('poem')">CONTINUE ❤️</button>
+
+</section>
+
+<!-- SECTION 4 -->
+
+<section id="poem">
+
+<h1>ஒரு உண்மை ❤️</h1>
+
+<p id="poemText"></p>
+
+<button onclick="next('message')">CONTINUE ❤️</button>
+
+</section>
+
+<!-- FINAL MESSAGE -->
+
+<section id="message">
+
+<h1>My Heart ❤️</h1>
+
+<p id="messageText"></p>
+
+</section>
+
+<script>
+
+function next(id){
+
+document.getElementById("music").play();
+
+let sections=document.querySelectorAll("section");
+
+sections.forEach(s=>s.style.display="none");
+
+document.getElementById(id).style.display="flex";
+
+if(id==="poem"){
+typePoem();
+}
+
+if(id==="message"){
+typeMessage();
+}
+
+}
+
+/* KAVITHAI TYPING */
+
+let poem=`நான் உன்னை பிடித்து நிற்பது
+ஒரு ஆசை மட்டும் இல்லை
+
+அது என் வாழ்க்கை.
+
+நீ என் வாழ்க்கையில் வந்த நாளிலிருந்து
+என் உலகமே நீ தான் என்று மாறிவிட்டது.
+
+நீ இல்லாத நாளை
+நான் நினைக்கவே முடியாது.
+
+ஏனெனில்
+நீ இல்லாத வாழ்க்கை
+எனக்கு வாழ்க்கை அல்ல.
+
+நான் உன்னிடம் கெஞ்சுவதும்
+கேட்பதும் ஒன்றே தான்…
+
+என்னை மன்னித்து
+என்னை ஏற்றுக்கொள்.
+
+நீ இல்லாமல்
+என்னால் வாழ முடியாது.
+
+ஏனெனில்
+நீ தான் என் உலகம்
+நீ தான் என் அமைதி
+நீ தான் என் சந்தோஷம்.
+
+இந்த வாழ்க்கையில்
+எனக்கு பெரிய ஆசைகள் எதுவும் இல்லை
+
+ஒரே ஒரு ஆசை மட்டும் தான்
+
+நீ என்னுடன் இருக்க வேண்டும்.
+
+எந்த சூழ்நிலையிலும்
+எந்த சிரமத்திலும்
+
+நான் உன்னை விடமாட்டேன்.
+
+உனக்காக
+எதையும் தாங்குவேன்
+
+ஏனெனில்
+
+இந்த உலகத்தில்
+எனக்கு மிகவும் முக்கியமானது
+
+நீ தான் ❤️`;
+
+let i=0;
+
+function typePoem(){
+
+let target=document.getElementById("poemText");
+
+function typing(){
+
+if(i<poem.length){
+
+target.innerHTML+=poem.charAt(i);
+
+i++;
+
+setTimeout(typing,35);
+
+}
+
+}
+
+typing();
+
+}
+
+/* FINAL MESSAGE TYPING */
+
+let message=`From the day I started talking with you
+I WAS ADDICTED TO YOU.
+
+I don't know how to explain it.
+
+I hurt you many times without realizing it
+BUT I NEVER WANTED TO.
+
+Sometimes misunderstandings happened.
+
+But one thing I want you to know…
+
+I NEVER WANTED TO HURT YOU.
+AND I NEVER WILL.
+
+In this life
+I TRULY WANT YOU BESIDE ME.
+
+Not just today
+Not just for some time
+
+BUT FOR MY WHOLE LIFE.
+
+Because honestly
+
+MY LIFE FEELS INCOMPLETE WITHOUT YOU.
+
+From now on,
+I promise I will not repeat the mistakes I made.
+
+I will try to become the person
+you truly deserve.
+
+I just want to be a good partner for you.
+
+Please don’t leave me…
+please don’t give up on us.
+
+All I want is
+to stay beside you
+and make you happy.
+❤️`;
+
+let j=0;
+
+function typeMessage(){
+
+let target=document.getElementById("messageText");
+
+function typing(){
+
+if(j<message.length){
+
+target.innerHTML+=message.charAt(j);
+
+j++;
+
+setTimeout(typing,35);
+
+}
+
+}
+
+typing();
+
+}
+
+</script>
+
+</body>
+</html>
